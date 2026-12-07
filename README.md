@@ -14,6 +14,7 @@
 | [0049-group-anagrams](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -136,6 +137,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/EzzeldeenMousa/leetcode-solutions/tree/master/0338-counting-bits) |
 ## Backtracking
 |  |
